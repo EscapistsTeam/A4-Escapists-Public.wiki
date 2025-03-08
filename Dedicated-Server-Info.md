@@ -88,7 +88,7 @@ For additional information about how to host the dedicated server, please take a
 - **Supported Values**: 1, 0
 - **Default Value**: 1
 - **Usage Example**: `"m_bUseSetupMenu": 1`
-- **Remarks**: *Transfers start menu to first logged in admin (`#login password` command) to setup the game parameters manually by him (this action will obviously bypass the mission config parameters entirely except `m_bUseSetupMenu`). Other clients-players will wait until someone logs in as admin and starts the game indefinetely. Disabling this parameter makes game start when first player joins the server, setup/startup menu will be not used at all and Escapists will use parameters from mission header + default values for parameters that's not being set there.*
+- **Remarks**: *Transfers start menu to first logged in admin (`#login password` command) to setup the game parameters manually (this action will obviously bypass the mission config parameters entirely except `m_bUseSetupMenu`). Other clients-players will wait until someone logs in as admin and starts the game indefinetely. Disabling this parameter makes game start when first player joins the server, setup/startup menu will be not used at all and Escapists will use parameters from mission header + default values for parameters that's not being set there.*
 
 #### m_sOccupyingFaction
 - **Description**: The key of the main antagonist faction.
