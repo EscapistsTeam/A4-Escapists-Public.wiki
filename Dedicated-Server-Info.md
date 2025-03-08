@@ -73,9 +73,7 @@ For additional information about how to host the dedicated server, please take a
 *Take note that enum and bool values should use **numbers** instead of enum titles and true/false:*
 ```json
 "gameProperties": {
-  ...
   "missionHeader": {
-     ...
      "m_eAiSkill": 20
      "m_eAiSkill": ROOKIE //wrong, parameter will be not recognized and used by the server
  
