@@ -242,7 +242,7 @@ For additional information about how to host the dedicated server, please take a
 - **Supported Values**: 1, 0
 - **Default Value**: 0
 - **Usage Example**: `"m_bUseWithstand": 1`
-- **Remarks**: *When enabled, allows epinephrine usage on yourself while laying unconscious. If disabled, players could regain consciousness by either refilling their resilience and/or blood levels (so getting their wounds treates) or epinephrine usage by their teammates.*
+- **Remarks**: *When enabled, allows epinephrine usage on yourself while laying unconscious. If disabled, players could regain consciousness by either refilling their resilience and/or blood levels (so their wounds treated) or epinephrine usage by their teammates.*
 
 #### m_bNotHideLocationMarkers
 - **Description**: When enabled, location types are shown on the map from the beginning instead of question mark icons.
