@@ -84,7 +84,7 @@ For additional information about how to host the dedicated server, please take a
 }
 ```
 
-#### m_sOccupyingFaction
+### m_sOccupyingFaction
 - **Description**: The key of the occupying faction.
 - **Supported Values**: "US", "USSR", "RANDOM"
 - **Usage Example**: `"m_sOccupyingFaction": "US"`
