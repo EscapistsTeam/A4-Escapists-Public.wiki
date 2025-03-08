@@ -1,10 +1,4 @@
 ##  Welcome to the Escapists wiki!
 
-Mostly technical stuff for server owners and admins.
-
-
-## [Mission Header parameters](qq)
-Mission header parameters for dedicated server.
-
-## [Server config example](qq)
-Dedicated server config example.
+## [Dedicated Server Info](https://github.com/igorkis-scrts/A4-Escapists-Docs/wiki/Dedicated-Server-Info)
+Various useful stuff for server owners and admins.
