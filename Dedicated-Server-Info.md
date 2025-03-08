@@ -156,7 +156,7 @@ For additional information about how to host the dedicated server, please take a
 - **Default Value**: 0.3
 - **Precision**: 2 decimal places
 - **Usage Example**: `"m_fDisabledLocationsRatio": 0.35`
-- **Remarks**: *At this moment location randomizator works this way - initially all locations are enabled, but then randomizer kicks in and disables (removes) random locations according to this ratio before the run starts. So, bigger the parameter - more locations will be disabled in the run. Cities, start areas and patrol locations are skilled.*
+- **Remarks**: *At this moment location randomizator works this way - initially all locations are enabled, but then randomizer kicks in and disables (removes) random locations according to this ratio before the run starts. So, bigger the parameter - more locations will be disabled in the run. Cities, start areas and patrol locations will be ignored.*
 
 #### m_iCivilianPresence
 - **Description**: Civilian presence - will civilians be present in the cities.
