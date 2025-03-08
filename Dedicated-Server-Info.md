@@ -3,6 +3,7 @@ Useful information for dedicated server owners and admins.
 
 ***
 ## Dedicated Server Config example
+Not every parameter here is necessary, but it's the config I use myself:
 ```json
 {
     "publicAddress": "---.---.---.---",
