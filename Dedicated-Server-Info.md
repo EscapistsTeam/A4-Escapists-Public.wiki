@@ -247,5 +247,5 @@ For additional information about how to host the dedicated server, please take a
 - **Description**: When enabled, location types are shown on the map from the beginning instead of question mark icons.
 - **Supported Values**: 1, 0
 - **Default Value**: 0
-- **Usage Example**: `"m_bNotHideLocationMarkers": 1``
+- **Usage Example**: `"m_bNotHideLocationMarkers": 1`
 - **Remarks**: *When enabled, all location types could be visible on the map from the get-go instead of being hidden behind question mark icon.*
