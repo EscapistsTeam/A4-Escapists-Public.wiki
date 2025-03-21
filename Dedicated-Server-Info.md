@@ -249,3 +249,10 @@ For additional information about how to host the dedicated server, please take a
 - **Default Value**: 0
 - **Usage Example**: `"m_bNotHideLocationMarkers": 1`
 - **Remarks**: *When enabled, all location types could be visible on the map from the get-go instead of being hidden behind question mark icon.*
+
+### m_bUseSpectator
+- **Description**: When enabled, players will enter spectator mode while laying unconscious.
+- **Supported Values**: 1, 0
+- **Default Value**: 1
+- **Usage Example**: `"m_bUseSpectator": 1`
+- **Remarks**: *Players will not enter spectator mode if withstand parameter is enabled and they have epinephrine (old self-revive screen will be used instead).*
