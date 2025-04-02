@@ -124,7 +124,7 @@ For additional information about how to host the dedicated server, please take a
 - **Usage Example**: `"m_eAiSkill": 20`
 - **Remarks**: *Cylon and None values are not supported, despite being having values in the EAISkill enum. Very likely mostly affects just enemy accuracy not touching their maneuvering and tactical abilities much or at all.*
 
-#### m_eHealthType
+### m_eHealthType
 - **Description**: The player character survivability.
 - **Supported Values**: 0 (default), 2 (SlightlyIncreased survivability), 4 (ModeratelyIncreased survivability)
 - **Default Value**: 0
