@@ -256,3 +256,9 @@ For additional information about how to host the dedicated server, please take a
 - **Default Value**: 1
 - **Usage Example**: `"m_bUseSpectator": 1`
 - **Remarks**: *Players will not enter spectator mode if withstand parameter is enabled and they have epinephrine (old self-revive screen will be used instead).*
+
+### m_bSilentSupports
+- **Description**: When enabled, notifications for upcoming enemy supports will be not shown.
+- **Supported Values**: 1, 0
+- **Default Value**: 0
+- **Usage Example**: `"m_bSilentSupports": 1`
