@@ -261,3 +261,10 @@ For additional information about how to host the dedicated server, please take a
 - **Supported Values**: 1, 0
 - **Default Value**: 0
 - **Usage Example**: `"m_bSilentSupports": 1`
+
+### m_iEmptyServerRestartTimeout
+- **Description**: Grace period (in seconds) for players to rejoin in-progress Escapists session. Otherwise, after running out of time, server will be forcibly restarted.
+- **Supported Values**: 1 to 10000
+- **Default Value**: 900
+- **Usage Example**: `"m_iNoPlayersRestartTimeout": 1200`
+- **Remarks**: *Variable is being checked as soon as server becomes empty. Repeated check will be disabled as soon. Disabled in single player and listen server environments (so, works only on dedicated server).*
