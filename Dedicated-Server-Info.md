@@ -40,7 +40,6 @@ Useful information for dedicated server owners and admins.
                 "m_iStartHours": 8,
                 "m_fTimeAcceleration": 10.0,
                 "m_fDisabledLocationsRatio": 0.35,
-                "m_fPatrolSpawnChance": 0.8,
                 "m_iCivilianPresence": 1,
                 "m_sStartingWeather": "RANDOM"
             }
