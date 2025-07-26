@@ -28,7 +28,7 @@ Useful information for dedicated server owners and admins.
             "networkViewDistance": 1000,
             "disableThirdPerson": false,
             "fastValidation": true,
-            "battlEye": false,
+            "battlEye": true,
             "VONDisableUI": false,
             "VONDisableDirectSpeechUI": false,
             "VONCanTransmitCrossFaction": true,
@@ -38,7 +38,7 @@ Useful information for dedicated server owners and admins.
                 "m_eAiSkill": 20,
                 "m_eHealthType": 2,
                 "m_iStartHours": 8,
-                "m_fTimeAcceleration": 10.0,
+                "m_fTimeAcceleration": 12.0,
                 "m_fDisabledLocationsRatio": 0.35,
                 "m_iCivilianPresence": 1,
                 "m_sStartingWeather": "RANDOM"
