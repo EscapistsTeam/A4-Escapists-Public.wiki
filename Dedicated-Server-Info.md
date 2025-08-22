@@ -60,6 +60,8 @@ Useful information for dedicated server owners and admins.
 Server executable should target JSON file with this config via `-config` startup parameter:  
 ```bat
 ArmaReforgerServer.exe -config myConfigFile.json
+//OR, when file is in config folder in server root folder
+ArmaReforgerServer.exe -config config/myConfigFile.json
 ```
 
 For additional information about how to host the dedicated server, please take a look at **official game documentation**:
