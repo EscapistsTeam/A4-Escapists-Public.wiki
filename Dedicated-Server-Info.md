@@ -38,7 +38,8 @@ Useful information for dedicated server owners and admins.
                 "m_eAiSkill": 20,
                 "m_eHealthType": 2,
                 "m_iStartHours": 8,
-                "m_fTimeAcceleration": 12.0,
+                "m_fTimeAccelerationDay": 12.0,
+                "m_fTimeAccelerationNight": 12.0,
                 "m_fDisabledLocationsRatio": 0.35,
                 "m_iCivilianPresence": 1,
                 "m_sStartingWeather": "RANDOM"
@@ -142,12 +143,19 @@ For additional information about how to host the dedicated server, please take a
 - **Default Value**: 8
 - **Usage Example**: `"m_iStartHours": 8`
 
-### m_fTimeAcceleration
-- **Description**: The general time acceleration factor.
+### m_fTimeAccelerationDay
+- **Description**: Daytime acceleration factor.
 - **Supported Values**: 0.1 to 12.0
 - **Default Value**: 1.0
 - **Precision**: 2 decimal places
-- **Usage Example**: `"m_fTimeAcceleration": 10.0`
+- **Usage Example**: `"m_fTimeAccelerationDay": 10.0`
+
+### m_fTimeAccelerationNight
+- **Description**: Nighttime acceleration factor.
+- **Supported Values**: 0.1 to 12.0
+- **Default Value**: 1.0
+- **Precision**: 2 decimal places
+- **Usage Example**: `"m_fTimeAccelerationNight": 10.0`
 
 ### m_fDisabledLocationsRatio
 - **Description**: The ratio of **disabled (removed)** locations in the run.
